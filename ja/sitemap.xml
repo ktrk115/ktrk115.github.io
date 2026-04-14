@@ -2,21 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://ktrk115.github.io/ja/projects/markupdm/</loc>
-    <lastmod>2025-04-15T00:00:00+00:00</lastmod>
+    <loc>https://ktrk115.github.io/ja/projects/brief2design/</loc>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://ktrk115.github.io/projects/markupdm/"
+                href="https://ktrk115.github.io/projects/brief2design/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://ktrk115.github.io/ja/projects/markupdm/"
+                href="https://ktrk115.github.io/ja/projects/brief2design/"
                 />
   </url><url>
     <loc>https://ktrk115.github.io/ja/projects/</loc>
-    <lastmod>2025-04-15T00:00:00+00:00</lastmod>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -29,7 +29,7 @@
                 />
   </url><url>
     <loc>https://ktrk115.github.io/ja/</loc>
-    <lastmod>2025-04-15T00:00:00+00:00</lastmod>
+    <lastmod>2026-04-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -39,6 +39,19 @@
                 rel="alternate"
                 hreflang="ja"
                 href="https://ktrk115.github.io/ja/"
+                />
+  </url><url>
+    <loc>https://ktrk115.github.io/ja/projects/markupdm/</loc>
+    <lastmod>2025-04-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://ktrk115.github.io/projects/markupdm/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://ktrk115.github.io/ja/projects/markupdm/"
                 />
   </url><url>
     <loc>https://ktrk115.github.io/ja/projects/fast_sprite/</loc>
